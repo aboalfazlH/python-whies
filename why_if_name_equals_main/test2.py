@@ -1,3 +1,7 @@
-import why_if_name_equals_main.test as test
+import test
 
 test.main()
+"""
+output == test
+خروجی == test
+"""
